@@ -12,3 +12,5 @@
 -----
 
 most of these profiles subprocess [ffmpeg](https://ffmpeg.org/). to see the flags used, see [transcode.go](https://github.com/sentriz/gonic/blob/master/transcode/transcode.go) :eyes: 
+
+![image](https://user-images.githubusercontent.com/6832539/200440827-7f56ee1a-191d-4f3e-9506-20a3cd211dc2.png)
