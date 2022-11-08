@@ -54,7 +54,7 @@ services:
 
 then start with `docker-compose up -d`
 
-### with systemd
+# with systemd
 
 tested on Ubuntu 21.04
 
@@ -111,6 +111,6 @@ $ journalctl --follow --unit gonic  # check logs
 should be installed and running on boot now 👍  
 view the admin UI at <http://localhost:4747>
 
-### elsewhere
+# elsewhere
 
 [![](https://repology.org/badge/vertical-allrepos/gonic.svg)](https://repology.org/project/gonic/versions)
