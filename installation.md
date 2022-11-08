@@ -1,7 +1,7 @@
 the default login is **admin**/**admin**.  
 password can then be changed from the web interface
 
-### from source
+# from source
 
 ```bash
 $ apt install build-essential git sqlite libtag1-dev ffmpeg libasound-dev # for debian like
@@ -14,9 +14,11 @@ $ gonic -h # or see "configuration options below"
 **note:** unfortunately if you do this above, you'll be compiling gonic locally on your machine
 (if someone knows how I can statically link sqlite3 and taglib, please let me know so I can distribute static binaries)
 
-### with docker
+# with docker
 
 the image is available on dockerhub as [sentriz/gonic](https://hub.docker.com/r/sentriz/gonic)
+
+use the `:latest` tag for the latest stable release, or `:nightly` for the experimental nightly builds from master 
 
 available architectures are
 
