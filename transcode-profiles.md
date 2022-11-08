@@ -1,6 +1,6 @@
 
 | name           | format     | default bitrate (kilobits/s) | description                                                                                                 |
-|----------------|-----------:|------------------------------|-------------------------------------------------------------------------------------------------------------|
+|----------------|------------|-----------------------------:|-------------------------------------------------------------------------------------------------------------|
 | `mp3`          | mp3        | **128 kb/s**                 | transcode to mp3 at 128 kb/s                                                                                |
 | `mp3_rg`       | mp3        | **128 kb/s**                 | transcode to mp3 at 128 kb/s, force replay gain, strip replay gain tags                                     |
 | `opus`         | opus       | **96 kb/s**                  | transcode to opus at 96 kb/s [(see recommended bitrates)](https://wiki.xiph.org/Opus_Recommended_Settings)  |
