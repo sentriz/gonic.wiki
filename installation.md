@@ -72,8 +72,13 @@ $ sudo apt install golang
 $ go version
 go version go1.16.2 linux/amd64
 
-$ sudo apt install build-essential git sqlite libtag1-dev ffmpeg libasound-dev
+$ sudo apt install build-essential git sqlite libtag1-dev ffmpeg mpv
 ```
+
+**note:**
+- `mpv` is only required if you want jukebox mode
+- `ffmpeg` is only required if you want to transcode audio
+
 
 2. install / compile gonic globally, and check version
 
