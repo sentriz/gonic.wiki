@@ -1,5 +1,7 @@
-the default login is **admin**/**admin**.  
-password can then be changed from the web interface
+
+
+:point_right: the default login is **admin**/**admin**.  
+:point_right: password can then be changed from the web interface
 
 # from source
 
