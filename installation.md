@@ -4,12 +4,17 @@ password can then be changed from the web interface
 # from source
 
 ```bash
-$ apt install build-essential git sqlite libtag1-dev ffmpeg libasound-dev # for debian like
-$ pacman -S base-devel git sqlite taglib ffmpeg alsa-lib                  # for arch like
+$ apt install build-essential git sqlite libtag1-dev ffmpeg mpv # for debian like
+$ pacman -S base-devel git sqlite taglib ffmpeg mpv             # for arch like
 $ go install go.senan.xyz/gonic/cmd/gonic@latest
 $ export PATH=$PATH:$HOME/go/bin
 $ gonic -h # or see "configuration options below"
 ```
+
+**note:**
+- `mpv` is only required if you want jukebox mode
+- `ffmpeg` is only required if you want to transcode audio
+
 
 **note:** unfortunately if you do this above, you'll be compiling gonic locally on your machine
 (if someone knows how I can statically link sqlite3 and taglib, please let me know so I can distribute static binaries)
