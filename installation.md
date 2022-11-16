@@ -65,14 +65,14 @@ then start with `docker-compose up -d`
 
 tested on Ubuntu 21.04
 
-1. install **go 1.16 or newer**, check version, and install dependencies
+1. install **go 1.19 or newer**, check version, and install dependencies
 
 ```shell
 $ sudo apt update
 $ sudo apt install golang
 
 $ go version
-go version go1.16.2 linux/amd64
+go version go1.19 linux/amd64
 
 $ sudo apt install build-essential git sqlite libtag1-dev ffmpeg mpv
 ```
