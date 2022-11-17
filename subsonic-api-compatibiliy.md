@@ -2,6 +2,10 @@ compatibility with the [subsonic api](https://web.archive.org/web/20220707025402
 
 more info in [#7](https://github.com/sentriz/gonic/issues/7)
 
+
+***
+
+
 - 1.0.0 (83.33%) 
   - [x] download 
   - [x] getCoverArt 
