@@ -43,9 +43,9 @@ services:
     image: sentriz/gonic:latest
     environment:
       - TZ
-    # optionally, see more env vars below
-    expose:
-      - 80
+      # optionally, see more available env vars in the readme
+    ports:
+      - 4747:80
     volumes:
       - ./data:/data # gonic db etc
       - /path/to/music:/music:ro # your music
