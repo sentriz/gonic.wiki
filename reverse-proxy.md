@@ -2,7 +2,7 @@ gonic supports a `proxy-prefix` config file option, env var, or command line arg
 
 for example with `GONIC_PROXY_PREFIX=gonic`
 
-# nginx
+# nginx (path routing)
 ```nginx
   location /gonic/ {
       proxy_pass http://localhost:4747/;
@@ -11,6 +11,15 @@ for example with `GONIC_PROXY_PREFIX=gonic`
       # set "X-Forwarded-Host" header for last.fm connection callback
       proxy_set_header X-Forwarded-Host $host;
   }
+```
+
+# apache (path routing)
+```apache
+<Location "/gonic" >
+    ProxyPass http://localhost:4747
+    ProxyPassReverse http://localhost:4747/gonic
+    ProxyPassReverseCookiePath "/" "/gonic"
+</Location>
 ```
 
 # traefik
