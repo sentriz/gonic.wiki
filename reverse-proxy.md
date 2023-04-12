@@ -1,4 +1,4 @@
-gonic supports a `proxy-prefix` config file option, env var, or command line argument
+for path routing, gonic supports a `proxy-prefix` config file option, env var, or command line argument
 
 for example with `GONIC_PROXY_PREFIX=gonic`
 
