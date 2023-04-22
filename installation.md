@@ -50,6 +50,7 @@ services:
       - ./data:/data # gonic db etc
       - /path/to/music:/music:ro # your music
       - /path/to/podcasts:/podcasts # your podcasts
+      - /path/to/playlists:/playlists # your playlists
       - /path/to/cache:/cache # transcode / covers / etc cache dir
 
     # set the following two sections if you've enabled jukebox
