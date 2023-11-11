@@ -101,7 +101,7 @@ more info in [#7](https://github.com/sentriz/gonic/issues/7)
 
 - **1.14.0** (0.0%) 
   - [ ] `getAlbumInfo` 
-  - [ ] `getAlbumInfo2` 
+  - [x] `getAlbumInfo2` 
   - [ ] `getCaptions` 
   - [ ] `getVideoInfo` 
 
