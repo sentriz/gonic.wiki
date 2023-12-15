@@ -21,4 +21,10 @@ smartplaylist:
 
 # whole room audio
 
-TODO show snapcast jukebox args
+can be achieved with [snapcast](https://github.com/badaix/snapcast) and the subsonic jukebox mode
+
+following https://github.com/badaix/snapcast/blob/master/doc/player_setup.md#mpv
+
+start gonic with `-jukebox-mode-mpv-extra-args "--ao=pcm --ao-pcm-file=path/to/my-pipe"`
+
+or `GONIC_JUKEBOX_MODE_MPV_EXTRA_ARGS="--ao=pcm --ao-pcm-file=path/to/my-pipe"`
