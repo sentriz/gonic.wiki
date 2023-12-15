@@ -19,7 +19,7 @@ smartplaylist:
       query: "genre:electronic ^genre:rock play_count:10.. year:..2000 play_count+"
 ```
 
-# whole room audio
+# jukebox multi room audio
 
 can be achieved with [snapcast](https://github.com/badaix/snapcast) and the subsonic jukebox mode
 
