@@ -29,9 +29,9 @@ start gonic with `-jukebox-mode-mpv-extra-args "--ao=pcm --ao-pcm-file=path/to/m
 
 or `GONIC_JUKEBOX_MODE_MPV_EXTRA_ARGS="--ao=pcm --ao-pcm-file=path/to/my-pipe"`
 
-# run jukebox as a Podman systemd unit (rootless):
+# run jukebox as a Podman systemd unit (rootless, assumes pipewire):
 
-if you use pipewire (which you should), edit the Dockerfile to add the `pipewire` package and run `podman build -t gonic .`
+edit the Dockerfile to add the `pipewire` package and run `podman build -t gonic .`
 
 create the directories: `mkdir -p ~/.gonic/{data,playlists,podcasts,cache}`
 
@@ -45,7 +45,7 @@ After=network.target sound.target
 [Container]
 Image=localhost/gonic:latest
 
-Volume=<DIRECTORY>:/music
+Volume=<DIRECTORY>:/music:ro
 
 Volume=%h/.gonic/data:/data
 Volume=%h/.gonic/playlists:/playlists
@@ -54,11 +54,9 @@ Volume=%h/.gonic/cache:/cache
 
 PublishPort=<PORT>:80
 
-Volume=/run/user/1000/pipewire-0:/tmp/pipewire-0
+Volume=/run/user/%U/pipewire-0:/tmp/pipewire-0
 Environment=PIPEWIRE_RUNTIME_DIR=/tmp
 Environment=GONIC_JUKEBOX_ENABLED=true
-AddDevice=/dev/snd
-PodmanArgs=--group-add=keep-groups
 
 [Install]
 WantedBy=default.target
