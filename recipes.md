@@ -29,9 +29,13 @@ start gonic with `-jukebox-mode-mpv-extra-args "--ao=pcm --ao-pcm-file=path/to/m
 
 or `GONIC_JUKEBOX_MODE_MPV_EXTRA_ARGS="--ao=pcm --ao-pcm-file=path/to/my-pipe"`
 
-# run jukebox as a Podman systemd unit (rootless, assumes pipewire):
+# bi-directional sync of stars to last.fm 
 
-edit the Dockerfile to add the `pipewire` package and run `podman build -t gonic .`
+see https://github.com/sentriz/gonic-lastfm-sync/
+
+# run jukebox as a podman systemd unit (rootless, pipewire):
+
+edit the `Dockerfile` to add the `pipewire` package and run `podman build -t gonic .`
 
 create the directories: `mkdir -p ~/.gonic/{data,playlists,podcasts,cache}`
 
