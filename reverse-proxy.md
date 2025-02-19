@@ -26,4 +26,8 @@ for example with `GONIC_PROXY_PREFIX=gonic`
 coming soon
 
 # caddy
-coming soon
+```caddy
+	handle_path /gonic* {
+		reverse_proxy http://localhost:4747
+	}
+```
