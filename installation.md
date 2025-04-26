@@ -4,7 +4,7 @@
 # from source
 
 ```bash
-$ apt install build-essential git sqlite libtag1-dev ffmpeg mpv # for debian like
+$ apt install build-essential git sqlite libtag-dev ffmpeg mpv # for debian like
 $ pacman -S base-devel git sqlite taglib ffmpeg mpv             # for arch like
 $ go install go.senan.xyz/gonic/cmd/gonic@latest
 $ export PATH=$PATH:$HOME/go/bin
