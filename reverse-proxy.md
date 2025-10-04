@@ -4,13 +4,14 @@ for example with `GONIC_PROXY_PREFIX=gonic`
 
 # nginx (path routing)
 ```nginx
-  location /gonic/ {
-      proxy_pass http://localhost:4747/;
-      # set "Secure" cookie if using HTTPS
-      proxy_cookie_path / "/; Secure";
-      # set "X-Forwarded-Host" header for last.fm connection callback
-      proxy_set_header X-Forwarded-Host $host;
-  }
+location /gonic {
+    rewrite ^/gonic(/.*)$ $1 break;
+    proxy_pass http://localhost:4747;
+    # set "Secure" cookie if using HTTPS
+    proxy_cookie_path / "/; Secure";
+    # set "X-Forwarded-Host" header for last.fm connection callback
+    proxy_set_header X-Forwarded-Host $host;
+}
 ```
 
 # apache (path routing)
