@@ -4,9 +4,7 @@
 # from source
 
 ```bash
-$ apt install build-essential git sqlite libtag-dev ffmpeg mpv # for debian like
-$ pacman -S base-devel git sqlite taglib ffmpeg mpv             # for arch like
-$ go install go.senan.xyz/gonic/cmd/gonic@latest
+$ CGO_ENABLED=0 go install go.senan.xyz/gonic/cmd/gonic@latest
 $ export PATH=$PATH:$HOME/go/bin
 $ gonic -h # or see "configuration options below"
 ```
@@ -14,10 +12,6 @@ $ gonic -h # or see "configuration options below"
 **note:**
 - `mpv` is only required if you want jukebox mode
 - `ffmpeg` is only required if you want to transcode audio
-
-
-**note:** unfortunately if you do this above, you'll be compiling gonic locally on your machine
-(if someone knows how I can statically link sqlite3 and taglib, please let me know so I can distribute static binaries)
 
 # with docker
 
@@ -73,7 +67,7 @@ $ sudo apt install golang
 $ go version
 go version go1.21 linux/amd64
 
-$ sudo apt install build-essential git sqlite libtag1-dev ffmpeg mpv
+$ sudo apt install git ffmpeg mpv
 ```
 
 **note:**
