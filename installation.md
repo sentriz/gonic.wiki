@@ -3,7 +3,14 @@
 
 # from source
 
-```bash
+install **go 1.25 or newer**
+
+```console
+$ go version
+go version go1.25.0 linux/amd64
+```
+
+```console
 $ CGO_ENABLED=0 go install go.senan.xyz/gonic/cmd/gonic@latest
 $ export PATH=$PATH:$HOME/go/bin
 $ gonic -h # or see "configuration options below"
@@ -60,7 +67,7 @@ tested on Ubuntu 21.04
 
 1. install **go 1.25 or newer**, check version, and install dependencies
 
-```shell
+```console
 $ sudo apt update
 $ sudo apt install golang
 
@@ -77,7 +84,7 @@ $ sudo apt install git ffmpeg mpv
 
 2. install / compile gonic globally, and check version
 
-```shell
+```console
 $ sudo GOBIN=/usr/local/bin go install go.senan.xyz/gonic/cmd/gonic@latest
 
 $ gonic -version
@@ -86,7 +93,7 @@ v0.19.0
 
 3. add a gonic user, create a data directory, and install a config file
 
-```shell
+```console
 $ sudo adduser --system --no-create-home --group gonic
 $ sudo mkdir -p /var/lib/gonic/ /etc/gonic/
 $ sudo chown -R gonic:gonic /var/lib/gonic/
@@ -95,7 +102,7 @@ $ sudo wget https://raw.githubusercontent.com/sentriz/gonic/master/contrib/confi
 
 4. update the config with your `music-path`, `podcast-path`, etc
 
-```shell
+```console
 $ sudo nano /etc/gonic/config
 music-path        <path to your music dir>
 podcast-path      <path to your podcasts dir>
@@ -104,7 +111,7 @@ cache-path        <path to cache dir>
 
 5. install the systemd service, check status or logs
 
-```shell
+```console
 $ sudo wget https://raw.githubusercontent.com/sentriz/gonic/master/contrib/gonic.service -O /etc/systemd/system/gonic.service
 $ sudo systemctl daemon-reload
 $ sudo systemctl enable --now gonic
