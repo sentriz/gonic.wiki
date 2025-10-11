@@ -15,7 +15,7 @@ $ gonic -h # or see "configuration options below"
 
 # with docker
 
-the image is available on dockerhub as [sentriz/gonic](https://hub.docker.com/r/sentriz/gonic)
+the image is available on Docker Hub as [sentriz/gonic](https://hub.docker.com/r/sentriz/gonic)
 
 use the `:latest` tag for the latest stable release, or `:nightly` for the experimental nightly builds from master 
 
@@ -58,14 +58,14 @@ then start with `docker-compose up -d`
 
 tested on Ubuntu 21.04
 
-1. install **go 1.21 or newer**, check version, and install dependencies
+1. install **go 1.25 or newer**, check version, and install dependencies
 
 ```shell
 $ sudo apt update
 $ sudo apt install golang
 
 $ go version
-go version go1.21 linux/amd64
+go version go1.25.0 linux/amd64
 
 $ sudo apt install git ffmpeg mpv
 ```
@@ -81,7 +81,7 @@ $ sudo apt install git ffmpeg mpv
 $ sudo GOBIN=/usr/local/bin go install go.senan.xyz/gonic/cmd/gonic@latest
 
 $ gonic -version
-v0.14.0
+v0.19.0
 ```
 
 3. add a gonic user, create a data directory, and install a config file
