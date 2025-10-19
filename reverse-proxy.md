@@ -28,6 +28,8 @@ coming soon
 
 # caddy
 ```caddy
+	redir /gonic /gonic/
+
 	handle_path /gonic* {
 		reverse_proxy http://localhost:4747
 	}
