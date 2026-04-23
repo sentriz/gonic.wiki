@@ -28,7 +28,7 @@ advertised by [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/doc
 
 ## new response fields populated
 
-- [`child`](https://opensubsonic.netlify.app/docs/responses/child/) (songs): `artists`, `albumArtists`, `displayArtist`, `displayAlbumArtist`, `genres`, `musicBrainzId`, `replayGain`
+- [`child`](https://opensubsonic.netlify.app/docs/responses/child/) (songs): `artists`, `albumArtists`, `displayArtist`, `displayAlbumArtist`, `contributors`, `displayComposer`, `genres`, `musicBrainzId`, `replayGain`
 - [`albumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/): `artists`, `displayArtist`, `genres`, `isCompilation`, `discTitles`, `musicBrainzId`
 
 # subsonic
