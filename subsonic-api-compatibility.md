@@ -14,12 +14,12 @@ advertised by [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/doc
 - [x] [`formPost`](https://opensubsonic.netlify.app/docs/extensions/formpost/) v1
 - [x] [`songLyrics`](https://opensubsonic.netlify.app/docs/extensions/songlyrics/) v1
 - [x] [`transcodeOffset`](https://opensubsonic.netlify.app/docs/extensions/transcodeoffset/) v1
+- [x] [`transcoding`](https://opensubsonic.netlify.app/docs/extensions/transcoding/) v1
 - [ ] [`apiKeyAuth`](https://opensubsonic.netlify.app/docs/extensions/apikeyauth/)
 - [ ] [`getPodcastEpisode`](https://opensubsonic.netlify.app/docs/extensions/getpodcastepisode/)
 - [ ] [`indexBasedQueue`](https://opensubsonic.netlify.app/docs/extensions/indexbasedqueue/)
 - [ ] [`playbackReport`](https://opensubsonic.netlify.app/docs/extensions/playbackreport/)
 - [ ] [`sonicSimilarity`](https://opensubsonic.netlify.app/docs/extensions/sonicsimilarity/)
-- [ ] [`transcoding`](https://opensubsonic.netlify.app/docs/extensions/transcoding/)
 
 ## additional endpoints
 
@@ -28,8 +28,8 @@ advertised by [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/doc
 
 ## new response fields populated
 
-- [`child`](https://opensubsonic.netlify.app/docs/responses/child/) (songs): `artists`, `albumArtists`, `displayArtist`, `displayAlbumArtist`, `contributors`, `displayComposer`, `genres`, `musicBrainzId`, `replayGain`
-- [`albumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/): `artists`, `displayArtist`, `genres`, `isCompilation`, `discTitles`, `musicBrainzId`, `recordLabels`
+- [`child`](https://opensubsonic.netlify.app/docs/responses/child/) (songs): `artists`, `albumArtists`, `displayArtist`, `displayAlbumArtist`, `contributors`, `displayComposer`, `genres`, `mediaType`, `musicBrainzId`, `played`, `replayGain`
+- [`albumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/): `artists`, `displayArtist`, `genres`, `isCompilation`, `discTitles`, `musicBrainzId`, `played`, `recordLabels`, `version`
 - [`artistID3`](https://opensubsonic.netlify.app/docs/responses/artistid3/): `roles`
 
 # subsonic
