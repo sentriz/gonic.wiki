@@ -30,7 +30,7 @@ advertised by [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/doc
 
 - [`child`](https://opensubsonic.netlify.app/docs/responses/child/) (songs): `artists`, `albumArtists`, `displayArtist`, `displayAlbumArtist`, `contributors`, `displayComposer`, `genres`, `mediaType`, `musicBrainzId`, `played`, `replayGain`
 - [`albumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/): `artists`, `displayArtist`, `genres`, `isCompilation`, `discTitles`, `musicBrainzId`, `played`, `recordLabels`, `version`
-- [`artistID3`](https://opensubsonic.netlify.app/docs/responses/artistid3/): `roles`
+- [`artistID3`](https://opensubsonic.netlify.app/docs/responses/artistid3/): `roles`, `disambiguation`
 
 # subsonic
 
