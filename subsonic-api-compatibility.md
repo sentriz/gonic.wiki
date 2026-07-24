@@ -13,6 +13,7 @@ advertised by [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/doc
 
 - [x] [`formPost`](https://opensubsonic.netlify.app/docs/extensions/formpost/) v1
 - [x] [`songLyrics`](https://opensubsonic.netlify.app/docs/extensions/songlyrics/) v1
+- [x] [`topSongsByArtistId`](https://opensubsonic.netlify.app/docs/extensions/topsongsbyartistid/) v1
 - [x] [`transcodeOffset`](https://opensubsonic.netlify.app/docs/extensions/transcodeoffset/) v1
 - [x] [`transcoding`](https://opensubsonic.netlify.app/docs/extensions/transcoding/) v1
 - [ ] [`apiKeyAuth`](https://opensubsonic.netlify.app/docs/extensions/apikeyauth/)
