@@ -35,14 +35,14 @@ advertised by [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/doc
 
 # subsonic
 
-- **1.0.0** (83.33%)
+- **1.0.0** (91.67%)
   - [x] `download`
   - [x] `getCoverArt`
   - [x] `getIndexes`
   - [x] `getLicense`
   - [x] `getMusicDirectory`
   - [x] `getMusicFolders`
-  - [ ] `getNowPlaying`
+  - [x] `getNowPlaying`
   - [x] `getPlaylist`
   - [x] `getPlaylists`
   - [x] `ping`
