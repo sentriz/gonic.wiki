@@ -2,6 +2,7 @@
 | name           | format     | default bitrate (kilobits/s) | description                                                                                                 |
 |----------------|------------|-----------------------------:|-------------------------------------------------------------------------------------------------------------|
 | `mp3`          | mp3        | **128 kb/s**                 | transcode to mp3 at 128 kb/s                                                                                |
+| `mp3_320`      | mp3        | **320 kb/s**                 | transcode to mp3 at 320 kb/s                                                                                |
 | `mp3_rg`       | mp3        | **128 kb/s**                 | transcode to mp3 at 128 kb/s, force replay gain, strip replay gain tags                                     |
 | `opus`         | opus       | **96 kb/s**                  | transcode to opus at 96 kb/s [(see recommended bitrates)](https://wiki.xiph.org/Opus_Recommended_Settings)  |
 | `opus_rg`      | opus       | **96 kb/s**                  | transcode to opus at 96 kb/s, force replay gain, strip replay gain metadata                                 |
@@ -9,7 +10,7 @@
 | `opus_128`     | opus       | **128 kb/s**                 | transcode to opus at 128 kb/s [(see recommended bitrates)](https://wiki.xiph.org/Opus_Recommended_Settings) |
 | `opus_128_rg`  | opus       | **128 kb/s**                 | transcode to opus at 128 kb/s, force replay gain, strip replay gain metadata                                |
 | `opus_128_car` | opus       | **128 kb/s**                 | same as above, but with a higher target baseline gain. good for listening in loud enironments like a car    |
-| `opus_192`    | opus      | **192 kb/s**                 | transcode to opus at 192 kb/s [(see recommended bitrates)](https://wiki.xiph.org/Opus_Recommended_Settings) |
+| `opus_192`     | opus       | **192 kb/s**                 | transcode to opus at 192 kb/s [(see recommended bitrates)](https://wiki.xiph.org/Opus_Recommended_Settings) |
 
 -----
 

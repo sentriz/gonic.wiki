@@ -16,6 +16,9 @@ advertised by [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/doc
 - [x] [`topSongsByArtistId`](https://opensubsonic.netlify.app/docs/extensions/topsongsbyartistid/) v1
 - [x] [`transcodeOffset`](https://opensubsonic.netlify.app/docs/extensions/transcodeoffset/) v1
 - [x] [`transcoding`](https://opensubsonic.netlify.app/docs/extensions/transcoding/) v1
+  - `getTranscodeDecision` returns a `transcodeParams` token for direct play too, so `getTranscodeStream` works for both cases
+  - the per-format and per-client overrides set in the web ui apply here too. a per-client override disables direct play and narrows the negotiation to its format (reason `server transcode preference`), unless the client can't play that format
+  - only the `http` streaming protocol is supported
 - [ ] [`apiKeyAuth`](https://opensubsonic.netlify.app/docs/extensions/apikeyauth/)
 - [ ] [`getPodcastEpisode`](https://opensubsonic.netlify.app/docs/extensions/getpodcastepisode/)
 - [ ] [`indexBasedQueue`](https://opensubsonic.netlify.app/docs/extensions/indexbasedqueue/)
